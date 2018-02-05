@@ -1,4 +1,4 @@
-Welcome to the NinjaLib wiki!
+# Welcome to the NinjaLib wiki!
 
 ## How to install
 1. Go to the [release page](https://github.com/Barlow-Robotics/NinjaLib/releases)
