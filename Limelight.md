@@ -1,5 +1,5 @@
 This is how you use the Limelight class file. 
-Here is the [Javadoc](Here is the [Javadoc](https://barlow-robotics.github.io/NinjaLib/docs/)).
+Here is the [Javadoc](Here is the [Javadoc](https://barlow-robotics.github.io/NinjaLib/docs/))
 
 ## Example
 
