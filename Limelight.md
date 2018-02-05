@@ -1,0 +1,21 @@
+This is how you use the Limelight class file. 
+Here is the [Javadoc](Here is the [Javadoc](https://barlow-robotics.github.io/NinjaLib/docs/)).
+
+## Example
+
+```Java
+	LimeLight limelight;
+	public limeLightExample() {
+		limelight = new LimeLight();
+	}
+	
+	public void getLimelightData() {
+		boolean hastarget = limelight.hasTarget;
+		
+		if(hastarget) {
+			System.out.println("X-Offset: " + limelight.xOffset);
+			System.out.println("Y-Offset: " + limelight.yOffset);
+			System.out.println("Pipeline: " + limelight.pipeline);
+		}
+
+```
